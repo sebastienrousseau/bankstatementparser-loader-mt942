@@ -9,7 +9,7 @@ without surprises. The roadmap reflects that focus.
 Releases stay on the `0.0.x` line, one `0.0.1` step at a time with the
 rest of the suite.
 
-## Shipped (0.0.37, current)
+## Shipped (0.0.38, current)
 
 - Built against core 0.0.36; the suite consistency check authenticates
   its GitHub API request.
