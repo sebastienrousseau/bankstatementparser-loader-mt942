@@ -481,7 +481,7 @@ hypothesis==6.168.5 ; (python_full_version < "4.0" and python_full_version >= "3
 idna==3.20 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.9" and python_version >= "3.11" \
     --hash=sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44 \
     --hash=sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
-importlib-metadata==9.0.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and python_version == "3.10" and python_full_version < "3.10.2" \
+importlib-metadata==9.0.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and (python_version == "3.10" and python_full_version < "3.10.2") \
     --hash=sha256:ab830580bc0ef3db61ce8fae716389e5462b67e033018bab6d8f80ef17172f99 \
     --hash=sha256:bba5600596a7e21f3eef53281cf28d6a5195634d2f2b78ff9501a3272c6eaab0
 iniconfig==2.3.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
@@ -1201,9 +1201,9 @@ numpy==2.5.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") a
 packageurl-python==0.17.6 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.8" and python_version >= "3.11" \
     --hash=sha256:1252ce3a102372ca6f86eb968e16f9014c4ba511c5c37d95a7f023e2ca6e5c25 \
     --hash=sha256:31a85c2717bc41dd818f3c62908685ff9eebcb68588213745b14a6ee9e7df7c9
-packaging==26.2 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.8" \
-    --hash=sha256:5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e \
-    --hash=sha256:ff452ff5a3e828ce110190feff1178bb1f2ea2281fa2075aadb987c2fb221661
+packaging==26.4 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
+    --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2 \
+    --hash=sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a
 pandas==2.3.3 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.9" \
     --hash=sha256:0242fe9a49aa8b4d78a4fa03acb397a58833ef6199e9aa40a95f027bb3a1b6e7 \
     --hash=sha256:1611aedd912e1ff81ff41c745822980c49ce4a7907537be8692c8dbc31924593 \
@@ -1792,6 +1792,6 @@ uc-micro-py==2.0.0 ; (python_full_version < "4.0" and python_full_version >= "3.
 urllib3==2.8.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and python_version >= "3.11" \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3 \
     --hash=sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63
-zipp==4.1.2 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and python_version == "3.10" and python_full_version < "3.10.2" \
+zipp==4.1.2 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" and (python_version == "3.10" and python_full_version < "3.10.2") \
     --hash=sha256:b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d \
     --hash=sha256:cf474b90b07ea932637e17c6b9479de2b2882900b0d311bdaf4f5c000a15a97f

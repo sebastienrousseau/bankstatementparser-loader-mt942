@@ -2,7 +2,7 @@
 annotated-types==0.7.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.8" \
     --hash=sha256:1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53 \
     --hash=sha256:aff07c09a53a08bc8cfccb9c85b05f1aa9a2a6f23728d790723543408344ce89
-atheris==3.1.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and sys_platform == "linux" and platform_machine == "x86_64" and python_version >= "3.12" \
+atheris==3.1.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (sys_platform == "linux" and platform_machine == "x86_64" and python_version >= "3.12") \
     --hash=sha256:315a0b5c819852b1ffe1ca72efc389c7724881f2c33e4aacb8c6bcec49bd5011 \
     --hash=sha256:ec5e11f21a4c197fe91f7aea2b2de88e623c73a21fc07b105ac6329a1588457b \
     --hash=sha256:f8a9f51ce8369026e8eb7b7174835e8c4c85a1a6db5d9add36c15100779d2a39
